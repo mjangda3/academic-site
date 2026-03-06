@@ -1,0 +1,94 @@
+.sidebar {
+  display: none;
+}
+
+@media (min-width: 1400px) {
+  .sidebar {
+    display: block;
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 13rem;
+    padding: 2rem 1.25rem;
+    z-index: 90;
+    overflow-y: auto;
+  }
+
+  .brand {
+    font-family: var(--font-serif);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--black);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+    display: block;
+    margin-bottom: 2rem;
+  }
+
+  .brand:hover {
+    opacity: 0.6;
+  }
+
+  .nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .link {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gray-mid);
+    text-decoration: none;
+    padding: 0.35rem 0;
+    transition: color 0.2s ease;
+    position: relative;
+  }
+
+  .link:hover {
+    color: var(--black);
+    opacity: 1;
+  }
+
+  .linkActive {
+    color: var(--accent);
+  }
+
+  .linkActive:hover {
+    color: var(--accent);
+  }
+
+  .linkActive::before {
+    content: "";
+    position: absolute;
+    left: -1.25rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 14px;
+    background: var(--accent);
+  }
+
+  .themeBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: none;
+    border: 1px dotted var(--gray-light);
+    color: var(--gray-mid);
+    cursor: pointer;
+    margin-top: 1.5rem;
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .themeBtn:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+}

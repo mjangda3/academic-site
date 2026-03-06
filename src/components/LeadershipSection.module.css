@@ -1,0 +1,156 @@
+.section {
+  padding: 2.5rem 0;
+  border-top: 2px dotted var(--gray-light);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  border: 2px dotted var(--gray-light);
+  padding: 1.25rem 1.5rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.cardOpen {
+  border-color: var(--accent);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.org {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--black);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.tagline {
+  font-size: 0.78rem;
+  color: var(--gray-mid);
+  margin: 0.1rem 0 0;
+}
+
+.years {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gray-mid);
+  white-space: nowrap;
+}
+
+.chevron {
+  color: var(--gray-mid);
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.card:hover .chevron {
+  color: var(--accent);
+}
+
+.role {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0 0 0.5rem;
+}
+
+.description {
+  font-size: 0.85rem;
+  color: var(--gray-dark);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Expanded details */
+.expandedInner {
+  padding-top: 0.75rem;
+  border-top: 1px dotted var(--gray-light);
+  margin-top: 0.75rem;
+}
+
+.achievements {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.5rem;
+}
+
+.achievementItem {
+  font-size: 0.82rem;
+  color: var(--gray-dark);
+  line-height: 1.7;
+  padding-left: 1rem;
+  position: relative;
+  margin-bottom: 0.25rem;
+}
+
+.achievementItem::before {
+  content: "\2013";
+  position: absolute;
+  left: 0;
+  color: var(--gray-mid);
+}
+
+.techTags {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.techTag {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  background: var(--accent-light);
+  border: 1px solid transparent;
+  padding: 0.1rem 0.5rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .headerRight {
+    gap: 0.4rem;
+  }
+}

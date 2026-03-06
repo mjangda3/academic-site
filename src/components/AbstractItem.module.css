@@ -1,0 +1,104 @@
+.item {
+  position: relative;
+  padding: 0.5rem 0.5rem 0.5rem 2.2rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: var(--gray-dark);
+  border-left: 3px solid transparent;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.item:hover {
+  border-left-color: var(--accent);
+  background: var(--accent-light);
+}
+
+.item::before {
+  counter-increment: abs-counter;
+  content: counter(abs-counter);
+  position: absolute;
+  left: 0.5rem;
+  top: 0.5rem;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--black);
+  width: 1.5rem;
+  text-align: right;
+}
+
+.note {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--black);
+  background: var(--gray-bg);
+  border: 1px dotted var(--gray-light);
+  padding: 0.1rem 0.55rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+.doiLink {
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+  color: var(--black);
+}
+
+.copyBtn {
+  position: absolute;
+  right: 0.5rem;
+  top: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  letter-spacing: 0.04em;
+  color: var(--gray-mid);
+  background: var(--white);
+  border: 1px dotted var(--gray-light);
+  padding: 0.25rem 0.6rem;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease, opacity 0.15s ease;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.copyBtnVisible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.item:focus-within .copyBtn {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.copyBtn:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  .item {
+    font-size: 0.82rem;
+  }
+
+  .copyBtn {
+    opacity: 1;
+    pointer-events: auto;
+    position: relative;
+    right: auto;
+    top: auto;
+    margin-top: 0.5rem;
+    display: inline-flex;
+  }
+}

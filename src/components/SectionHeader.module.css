@@ -1,0 +1,30 @@
+.wrapper {
+  position: relative;
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--black);
+  margin-bottom: 1.25rem;
+}
+
+.heading::before {
+  content: "\25A0";
+  font-size: 0.5rem;
+  vertical-align: middle;
+  margin-right: 0.6rem;
+  color: var(--gray-mid);
+}
+
+.number {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .heading {
+    font-size: 1.2rem;
+  }
+}

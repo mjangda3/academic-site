@@ -1,0 +1,233 @@
+.section {
+  padding: 2.5rem 0;
+  border-top: 2px dotted var(--gray-light);
+}
+
+.timeline {
+  position: relative;
+  padding-left: 28px;
+  margin-top: 1.5rem;
+}
+
+/* Animated vertical dotted line */
+.line {
+  position: absolute;
+  left: 4px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    var(--gray-light) 0px,
+    var(--gray-light) 4px,
+    transparent 4px,
+    transparent 8px
+  );
+  transform-origin: top;
+}
+
+.entry {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.entry:last-child {
+  margin-bottom: 0;
+}
+
+/* Dots on the timeline */
+.dot {
+  position: absolute;
+  left: -28px;
+  top: 1.4rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.dotFilled {
+  background: var(--accent);
+}
+
+.dotHollow {
+  background: var(--white);
+  border: 1.5px solid var(--gray-mid);
+}
+
+/* Card */
+.card {
+  border: 2px dotted var(--gray-light);
+  padding: 1.25rem 1.5rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.cardOpen {
+  border-color: var(--accent);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.cardHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.chevron {
+  color: var(--gray-mid);
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.card:hover .chevron {
+  color: var(--accent);
+}
+
+.years {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gray-mid);
+  margin-bottom: 0.2rem;
+}
+
+.degree {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--black);
+  margin: 0 0 0.15rem;
+  letter-spacing: -0.01em;
+}
+
+.institution {
+  font-size: 0.85rem;
+  color: var(--gray-dark);
+  margin: 0;
+}
+
+/* Expanded details */
+.detailsInner {
+  padding-top: 1rem;
+  border-top: 1px dotted var(--gray-light);
+  margin-top: 1rem;
+}
+
+.detailRow {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  align-items: baseline;
+}
+
+.detailRow:last-child {
+  margin-bottom: 0;
+}
+
+.detailLabel {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gray-mid);
+  white-space: nowrap;
+  flex-shrink: 0;
+  min-width: 120px;
+}
+
+.detailValue {
+  font-size: 0.85rem;
+  color: var(--gray-dark);
+  line-height: 1.6;
+}
+
+.coursework {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px dotted var(--gray-light);
+}
+
+.courseworkLabel {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gray-mid);
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.courseworkTags {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.courseworkTag {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  background: var(--accent-light);
+  border: 1px solid transparent;
+  padding: 0.1rem 0.5rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .timeline {
+    padding-left: 24px;
+  }
+
+  .dot {
+    left: -24px;
+    width: 8px;
+    height: 8px;
+  }
+
+  .line {
+    left: 3px;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+
+  .logo {
+    width: 30px;
+    height: 30px;
+  }
+
+  .degree {
+    font-size: 0.95rem;
+  }
+
+  .detailRow {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .detailLabel {
+    min-width: unset;
+  }
+}

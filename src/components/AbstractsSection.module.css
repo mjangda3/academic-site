@@ -1,0 +1,9 @@
+.section {
+  padding: 2.5rem 0;
+  border-top: 2px dotted var(--gray-light);
+}
+
+.list {
+  list-style: none;
+  counter-reset: abs-counter;
+}
