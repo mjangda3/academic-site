@@ -1,15 +1,5 @@
 export const experience = [
   {
-    id: "nimbus",
-    icon: "briefcase",
-    role: "Clinical Data Scientist",
-    company: "Nimbus Health",
-    years: "2025 \u2013 Present",
-    description:
-      "Fine-tuned GPT-4o to score nurse-patient calls against 35+ rubric questions, validated against clinician ratings. Also ran a study on how scheduling delays affect pulmonary rehab dropout across 658 patients at 5 clinics. Two manuscripts under review at JMIR.",
-    tech: ["Python", "GPT-4o", "Clinical NLP"],
-  },
-  {
     id: "aims",
     icon: "lab",
     role: "Research Data Analyst",
@@ -18,6 +8,16 @@ export const experience = [
     description:
       "Developing ML models for critical care: temporal transformers for ICU nutrition prediction, LLM safety evaluation, and AKI prediction in cardiac surgery patients.",
     tech: ["Python", "PyTorch", "MIMIC-IV", "EHR Data"],
+  },
+  {
+    id: "nimbus",
+    icon: "briefcase",
+    role: "Clinical Data Scientist",
+    company: "Nimbus Health",
+    years: "2025 \u2013 May 2026",
+    description:
+      "Fine-tuned GPT-4o to score nurse-patient calls against 35+ rubric questions, validated against clinician ratings. Also ran a study on how scheduling delays affect pulmonary rehab dropout across 658 patients at 5 clinics. Two manuscripts under review at JMIR.",
+    tech: ["Python", "GPT-4o", "Clinical NLP"],
   },
   {
     id: "merrit",

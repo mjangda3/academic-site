@@ -48,17 +48,6 @@ export function About() {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.55, ease: "easeOut" }}
       >
-        As a Clinical Data Scientist at <strong>Nimbus Health</strong>, he
-        built fine-tuned language model systems for clinical call quality
-        assessment and causal inference pipelines measuring treatment effects
-        in pulmonary care.
-      </motion.p>
-      <motion.p
-        className={styles.text}
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.5, delay: 0.7, ease: "easeOut" }}
-      >
         His research interests include transformer architectures for temporal
         EHR prediction, LLM evaluation and safety in clinical settings, and
         bridging the gap between offline model performance and production
@@ -69,7 +58,7 @@ export function About() {
         className={styles.advisors}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ duration: 0.5, delay: 0.85, ease: "easeOut" }}
+        transition={{ duration: 0.5, delay: 0.7, ease: "easeOut" }}
       >
         <p className={styles.advisorLabel}>Advisors</p>
         <div className={styles.advisorList}>

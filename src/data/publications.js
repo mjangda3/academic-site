@@ -58,4 +58,34 @@ export const publications = [
     note: "Under Review",
     url: null,
   },
+  {
+    id: 7,
+    authors:
+      "**Jangda, M.**, Capone, C., Villegas, A., Sawant, A., Shaikh, A., Milekic, B., Alleva, E., Leibner, E., Patel, D., Gupta, R., Kaplan, S., Lay, C., Ahmed, S., Oropello, J., Gidwani, U., Manasia, A., Kohli-Seth, R., Timsina, P., Charney, A.W., Nadkarni, G.N., & Sakhuja, A.",
+    title:
+      "PERSIST: A Machine Learning Model for Continuous Prediction of Prolonged ICU Length of Stay.",
+    venue: "BMC Critical Care.",
+    note: "Submitted",
+    url: null,
+  },
+  {
+    id: 8,
+    authors:
+      "Hazare, N.S., Oh, W., Kumar, G., Goel, N., Shaikh, A., Sharma, A., Desman, J., Kumar, A., Robles, C., Singh, A., **Jangda, M.**, Agaron, S., Ngai, D., Parchure, P., Ramaswamy, A., Timsina, P., Lampert, J., Kaplan, B., Vakil, A., Klang, E., Charney, A., Nadkarni, G.N., & Sakhuja, A.",
+    title:
+      "Physician-Facing AI Tools Show Distinct Failure Modes Under Structured Stress Testing.",
+    venue: "JAMA Internal Medicine.",
+    note: "Submitted",
+    url: null,
+  },
+  {
+    id: 9,
+    authors:
+      "Sabounchi, M., Hazare, N., Capone, C., **Jangda, M.**, Oh, W., Jayaraman, P., Gupta, S., Sawant, A., Kuschner, Z., Parchure, P., Timsina, P., Kaplan, B., Vakil, A., Kohli-Seth, R., Kovatch, P., Glicksberg, B., Stump, L., Charney, A., Nadkarni, G.N., & Sakhuja, A.",
+    title:
+      "Data-Reflector: An Agentic Exploratory Data Analysis Platform for Researchers.",
+    venue: "JAMIA Open.",
+    note: "Submitted",
+    url: null,
+  },
 ];

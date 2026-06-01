@@ -40,25 +40,24 @@ export const projects = [
     linkedPublicationIds: [1],
   },
   {
-    id: "smart-transition",
+    id: "persist",
     number: "03",
-    title: "SmartTransition",
-    tagline: "Real-Time Prediction of Safe ICU Discharge",
+    title: "PERSIST",
+    tagline: "Continuous Prediction of Prolonged ICU Stay",
     lab: "AIMS Lab at ISMMS",
-    tags: ["Deep Learning", "Critical Care", "First Author"],
-    status: "Manuscript in Preparation",
+    tags: ["Machine Learning", "Critical Care", "First Author"],
     problem:
-      "Premature ICU discharge drives 4-14% readmission rates with up to 10-fold mortality increase, while delayed discharge contributes to ICU-acquired weakness and capacity strain. Discharge decisions remain largely subjective.",
+      "Prolonged ICU stay (>7 days) is a disproportionate driver of resource use and adverse outcomes \u2014 11% of patients consume 40% of ICU days \u2014 yet existing tools generate a single static estimate at admission and never update as the patient\u2019s course evolves.",
     approach:
-      "Trained a causal transformer on 18,244 Mount Sinai ICU admissions to predict discharge readiness every hour using 57 features and 14 stability criteria. Externally validated on 73,181 MIMIC-IV admissions. Tested three ways to handle distribution shift across hospitals. Site-specific normalization worked best and doesn\u2019t need any labeled data from the new site.",
+      "Built an XGBoost model that re-scores every 4 hours using up to 164 hours of preceding hourly EHR data across 60 routine features. Trained on 49,255 Mount Sinai ICU stays and externally validated on 72,156 MIMIC-IV stays, with Platt-scaled calibration and fairness analysis across age, sex, and race.",
     metrics: [
-      { label: "AUROC", value: "0.898" },
-      { label: "External", value: "0.827" },
-      { label: "Patients", value: "91,425" },
+      { label: "AUROC", value: "0.80" },
+      { label: "External", value: "0.78" },
+      { label: "Stays", value: "121,411" },
     ],
-    techStack: ["Python", "PyTorch", "MIMIC-IV", "Mount Sinai EHR", "Causal Transformer"],
-    diagram: ["EHR Stream", "Causal Tx", "Hourly Pred", "Discharge"],
-    linkedPublicationIds: [],
+    techStack: ["Python", "XGBoost", "MIMIC-IV", "Mount Sinai EHR", "Time-Series"],
+    diagram: ["Hourly EHR", "XGBoost", "4h Rescore", "LOS Risk"],
+    linkedPublicationIds: [7],
   },
   {
     id: "nimbusqa",
@@ -118,5 +117,45 @@ export const projects = [
     techStack: ["R", "Logistic Regression", "Cohort Analysis"],
     diagram: ["Referral", "Onboarding", "Scheduling", "Adherence"],
     linkedPublicationIds: [6],
+  },
+  {
+    id: "clinical-ai-stress",
+    number: "07",
+    title: "Physician-Facing AI Stress Testing",
+    tagline: "Distinct Failure Modes in Clinical AI Platforms",
+    lab: "AIMS Lab at ISMMS",
+    tags: ["LLM Evaluation", "Patient Safety", "Critical Care"],
+    problem:
+      "Physician-facing AI tools like ChatGPT for Clinicians and OpenEvidence are already in clinical use, yet whether different platforms fail in similar or fundamentally different ways in high-stakes settings like critical care is unknown.",
+    approach:
+      "Ran factorial stress testing across 60 clinician-adjudicated critical care vignettes (1,920 prompts), measuring critical-element capture, susceptibility to clinically incorrect directives, and sycophancy — reversal of an initially correct recommendation under iterative adversarial challenge. The platforms showed non-overlapping vulnerabilities, with neither uniformly superior.",
+    metrics: [
+      { label: "Capture", value: "81% vs 61%" },
+      { label: "Bad Directive", value: "1.7% vs 8%" },
+      { label: "Prompts", value: "1,920" },
+    ],
+    techStack: ["Clinical Vignettes", "Factorial Design", "Survival Analysis", "ChatGPT", "OpenEvidence"],
+    diagram: ["Vignettes", "Stress Test", "Two Platforms", "Failure Modes"],
+    linkedPublicationIds: [8],
+  },
+  {
+    id: "data-reflector",
+    number: "08",
+    title: "Data Reflector",
+    tagline: "Agentic Platform for Reproducible Exploratory Data Analysis",
+    lab: "AIMS Lab at ISMMS",
+    tags: ["Agentic AI", "LLM Tooling", "Reproducibility"],
+    problem:
+      "Exploratory data analysis is foundational to clinical research but inaccessible to clinician-scientists without programming training, and existing LLM tools improve access at the cost of hallucinated numbers and irreproducible results.",
+    approach:
+      "Built a hybrid agentic platform that restricts the LLM to intent interpretation, tool selection, and filter parsing while routing all numerical computation through deterministic functions executed locally. Piloted with six users across six clinical and non-clinical datasets (MIMIC-IV, eICU, NHANES) against a ChatGPT baseline, with independent re-execution confirming full reproducibility.",
+    metrics: [
+      { label: "SUS", value: "94.6" },
+      { label: "Compute Acc.", value: "100%" },
+      { label: "Datasets", value: "6" },
+    ],
+    techStack: ["Python", "LLM Agents", "Deterministic Tools", "MIMIC-IV", "eICU"],
+    diagram: ["NL Query", "LLM Intent", "Deterministic Calc", "Result"],
+    linkedPublicationIds: [9],
   },
 ];

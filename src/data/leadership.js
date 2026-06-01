@@ -33,17 +33,17 @@ export const leadership = [
     },
   },
   {
-    id: "med-ethics",
-    role: "Research Liaison",
-    organization: "Medical Ethics Interest Group",
+    id: "info-officer",
+    role: "Information Officer",
+    organization: "Student Government",
     tagline: "University of Miami Miller School of Medicine",
-    years: "2025 \u2013 Present",
+    years: "2026 \u2013 Present",
     description:
-      "Connecting the ethics group with ongoing research, especially around AI in healthcare and what responsible deployment actually looks like.",
+      "Serving on the Miller student government as Information Officer, managing communications and keeping the student body informed.",
     expandedDetails: {
       achievements: [
-        "Running journal clubs on AI ethics and clinical research",
-        "Helping students think critically about AI in patient care",
+        "Coordinating communications and announcements across the student body",
+        "Maintaining information channels for student government initiatives",
       ],
       tech: null,
     },
